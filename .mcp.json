@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "context7": {
+      "type": "stdio",
+      "command": "/home/emoney/.nvm/versions/node/v24.20.0/bin/node",
+      "args": [
+        "/home/emoney/.nvm/versions/node/v24.20.0/lib/node_modules/npm/bin/npx-cli.js",
+        "-y",
+        "@upstash/context7-mcp"
+      ],
+      "env": {
+        "PATH": "/home/emoney/.nvm/versions/node/v24.20.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      }
+    }
+  }
+}
